@@ -54,7 +54,7 @@ build_js_apis
 
 ## Test accounts
 
-[](https://github.com/hipponot/nimbee/wiki/Test-User-Accounts)
+[link to test emails](https://github.com/hipponot/nimbee/wiki/Test-User-Accounts)
 
 ## Fast Build Steps
 
